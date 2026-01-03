@@ -1,4 +1,4 @@
-USE sys;
+USE football_db;
 
 create table team_rank (
        TEAM_ID INT ,
